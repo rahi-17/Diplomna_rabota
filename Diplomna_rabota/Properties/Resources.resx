@@ -1,0 +1,466 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="nikeklin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\nikeklin.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantaloni_mujki2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\pantaloni_mujki2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dunki" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\dunki.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\pantalon6.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pola4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\pola4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="qketa_muje1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\qketa_muje1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kusi_pantaloni6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\kusi_pantaloni6.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="reddot" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\reddot.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="niketeniska1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\niketeniska1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kusi_pantaloni5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\kusi_pantaloni5.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="guessteniska" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\guessteniska.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="qke3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\qke3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pumateniska" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\pumateniska.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="adidasteniska1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\adidasteniska1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tommybluza2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\tommybluza2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="adidasklin2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\adidasklin2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="project_logo1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\project_logo1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="thenorthfacebluza" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\thenorthfacebluza.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dunki1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\dunki1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="nikeklin3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\nikeklin3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="lacostebluza" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\lacostebluza.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="puma" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\puma.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="thenorthfaceteniska" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\thenorthfaceteniska.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kusi_pantaloni3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\kusi_pantaloni3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\pantalon5.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tommy-hilfiger-2-logo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\tommy-hilfiger-2-logo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="profileicon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\profileicon.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="teniska6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\teniska6.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="nikeklin2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\nikeklin2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="teniska5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\teniska5.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dunki4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\dunki4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kolichka" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\kolichka.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="klinkojen" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\klinkojen.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dunki41" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\dunki4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="qketa_muje3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\qketa_muje3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantaloni_mujki3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\pantaloni_mujki3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="qketa_muje21" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\qketa_muje2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kusi_pantaloni4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\kusi_pantaloni4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\pantalon2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="guess" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\guess.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="qketa_muje4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\qketa_muje4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="adidas1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\adidas1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mujka_bluza7" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\mujka_bluza7.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roklq2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\roklq2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kusi_pantaloni2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\kusi_pantaloni2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\pantalon4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="adidasteniska" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\adidasteniska.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dunki2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\dunki2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\pantalon3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="teniska4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\teniska4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tommyteniska" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\tommyteniska.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="klinrozov" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\klinrozov.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="niketeniska" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\niketeniska.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="qketa_muje2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\qketa_muje2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="qke2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\qke2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="snimka1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\snimka1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="lacoste" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\lacoste.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="qke1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\qke1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="teniska1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\teniska1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="nike" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\nike.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantaloni_mujki4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\pantaloni_mujki4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="guessbluza" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\guessbluza.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mujka_bluza3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\mujka_bluza3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="teniska3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\teniska3.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mujka_bluza6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\mujka_bluza6.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kusi_pantaloni1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\kusi_pantaloni1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mujka_bluza5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\mujka_bluza5.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantaloni_mujki1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\pantaloni_mujki1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roklq4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\roklq4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="The_North_Face" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\The_North_Face.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roklq1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\roklq1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dunki3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\dunki3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\pantalon1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="teniska2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\teniska2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dunki21" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\dunki2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tommybluza" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\tommybluza.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="roklq3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\roklq3.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="lacostebluza2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\lacostebluza2.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="niketeniska2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\niketeniska.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Nike-Logo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Nike-Logo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="adidasklin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\adidasklin.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dunki31" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\dunki3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="qketa_muje11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\qketa_muje1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mujka_bluza2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\mujka_bluza2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pola1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\pola1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pola3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\pola3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mujka_bluza1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\мъжки дрехи\mujka_bluza1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pola2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\pola2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="qke4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\Женски дрехи\qke4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="komplekt_momche1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\komplekt_momche1.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="komplekt_momche2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\komplekt_momche2.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="komplekt_momche3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\komplekt_momche3.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="komplekt_momche4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\komplekt_momche4.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="komplekt_momiche1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\komplekt_momiche1.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="komplekt_momiche2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\komplekt_momiche2.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="komplekt_momiche3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\komplekt_momiche3.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="komplekt_momiche4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\komplekt_momiche4.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon_momcheta1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\pantalon_momcheta1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon_momcheta2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\pantalon_momcheta2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon_momcheta3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\pantalon_momcheta3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon_momcheta4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\pantalon_momcheta4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon_momicheta1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\pantalon_momicheta1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon_momicheta2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\pantalon_momicheta2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon_momicheta3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\pantalon_momicheta3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pantalon_momicheta4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\pantalon_momicheta4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="temiska_momcheta2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\temiska_momcheta2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="temiska_momcheta3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\temiska_momcheta3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="temiska_momcheta4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\temiska_momcheta4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="temiska_momcheta5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\temiska_momcheta5.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="temiska_momcheta6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\temiska_momcheta6.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="temiska_momicheta1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\temiska_momicheta1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="temiska_momicheta2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\temiska_momicheta2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="temiska_momicheta3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\temiska_momicheta3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="temiska_momicheta4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\temiska_momicheta4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="temiska_momicheta5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Debug\детски дрехи\temiska_momicheta5.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>
